@@ -91,7 +91,7 @@ tail -f /home/ray16/presence-wa-reminder/reminder.log
 Contoh output:
 
 ```
-[SEND] ⏰ Presensi pulang sudah lewat 5 menit! => {"detail":"success! message in queue","id":["115270407"],"process":"pending","quota":{"62895393093231":{"details":"deduced from total quota","quota":998,"remaining":997,"used":1}},"requestid":65152133,"status":true,"target":["120363403005580018@g.us"]}
+[SEND] ⏰ Presensi pulang sudah lewat 5 menit! => {"detail":"success! message in queue","id":["115270407"],"process":"pending","quota":{"628...":{"details":"deduced from total quota","quota":998,"remaining":997,"used":1}},"requestid":65152133,"status":true,"target":["...@g.us"]}
 ```
 
 ---
