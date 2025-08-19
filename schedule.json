@@ -1,0 +1,19 @@
+{
+  "timezone": "Asia/Makassar",
+  "shifts": {
+    "mon-thu": {
+      "checkin": "07:30",
+      "checkout": "15:09"
+    },
+    "fri": {
+      "checkin": "07:30",
+      "checkout": "16:30"
+    }
+  },
+  "reminders": {
+    "before_in": -10,
+    "after_in": 5,
+    "before_out": -10,
+    "after_out": 5
+  }
+}
